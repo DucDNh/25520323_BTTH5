@@ -14,4 +14,7 @@ public :
     virtual void nhap();
     virtual void xuat();
     void setLoaiGiaoDich(int loai);
+
+    double getThanhTien() const { return thanhTien; }
+    CDate getNgayGiaoDich() const { return ngayGiaoDich; }
 };
